@@ -92,7 +92,7 @@
         "remark-frontmatter": "^5.0.0",
         "remark-math": "^6.0.0",
         "tar": "^6.2.1",
-        "ws": "^8.19.0"
+        "ws": "^8.23.0"
     },
     "devDependencies": {
         "@buape/carbon": "0.16.0",
